@@ -1,0 +1,68 @@
+﻿{
+    "schema":  "glossary-v2",
+    "items":  [
+                  {
+                      "term":  "PVC foam board",
+                      "aliases":  [
+                                      "PVC foam sheet",
+                                      "expanded PVC sheet",
+                                      "foamed PVC board"
+                                  ],
+                      "definition":  "Rigid foamed PVC sheet used for signs, displays, cabinets, decoration, and fabrication.",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "term":  "Free foam",
+                      "aliases":  [
+                                      "free-foam PVC"
+                                  ],
+                      "definition":  "PVC foam board process where foaming expansion occurs after the die, often used for printable sheets.",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "term":  "Celuka",
+                      "aliases":  [
+                                      "Celuka board"
+                                  ],
+                      "definition":  "PVC foam board process that forms a denser outer skin over a foamed core.",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "term":  "Co-extrusion",
+                      "aliases":  [
+                                      "co-extruded board"
+                                  ],
+                      "definition":  "Extrusion method combining outer layers with a foamed core.",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "term":  "Density",
+                      "aliases":  [
+                                      "board density"
+                                  ],
+                      "definition":  "Mass per unit volume, commonly used to classify PVC foam board grades.",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  }
+              ],
+    "review_status":  "technical-review-needed",
+    "source_ids":  [
+                       "local-website-knowledge-docx"
+                   ],
+    "confidence":  "medium",
+    "last_verified":  null
+}

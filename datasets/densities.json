@@ -1,0 +1,62 @@
+﻿{
+    "schema":  "densities-v2",
+    "unit":  "g/cm3",
+    "status":  "indicative-ranges-require-verification",
+    "items":  [
+                  {
+                      "range":  "0.35-0.45",
+                      "category":  "lower density",
+                      "typical_use":  [
+                                          "temporary signs",
+                                          "light indoor panels"
+                                      ],
+                      "cautions":  [
+                                       "lower stiffness",
+                                       "weaker fastener performance"
+                                   ],
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "range":  "0.45-0.65",
+                      "category":  "medium density",
+                      "typical_use":  [
+                                          "printing",
+                                          "display",
+                                          "general fabrication"
+                                      ],
+                      "cautions":  [
+                                       "verify machining and flatness"
+                                   ],
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "range":  "0.65-0.90",
+                      "category":  "higher density",
+                      "typical_use":  [
+                                          "cabinets",
+                                          "CNC parts",
+                                          "furniture components"
+                                      ],
+                      "cautions":  [
+                                       "higher weight",
+                                       "higher cost"
+                                   ],
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  }
+              ],
+    "review_status":  "technical-review-needed",
+    "source_ids":  [
+                       "local-website-knowledge-docx"
+                   ],
+    "confidence":  "medium",
+    "last_verified":  null
+}

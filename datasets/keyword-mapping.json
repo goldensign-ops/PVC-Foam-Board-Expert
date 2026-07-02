@@ -1,0 +1,82 @@
+﻿{
+    "schema":  "keyword-mapping-v2",
+    "items":  [
+                  {
+                      "keyword":  "PVC foam board",
+                      "intent":  "general knowledge",
+                      "documents":  [
+                                        "../materials/pvc-foam-board-overview.md",
+                                        "../faq/complete-faq.md"
+                                    ],
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "keyword":  "PVC foam board density",
+                      "intent":  "selection",
+                      "documents":  [
+                                        "../materials/density-and-grade-selection.md",
+                                        "../datasets/densities.json"
+                                    ],
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "keyword":  "PVC foam board vs MDF",
+                      "intent":  "comparison",
+                      "documents":  [
+                                        "../comparisons/pvc-foam-board-vs-mdf.md"
+                                    ],
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "keyword":  "PVC foam board cabinets",
+                      "intent":  "application",
+                      "documents":  [
+                                        "../applications/kitchen-cabinets.md",
+                                        "../applications/bathroom-cabinets.md"
+                                    ],
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "keyword":  "PVC foam board CNC",
+                      "intent":  "fabrication",
+                      "documents":  [
+                                        "../manufacturing/cnc-machining.md",
+                                        "../manufacturing/routing.md"
+                                    ],
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "keyword":  "PVC foam board outdoor",
+                      "intent":  "application risk",
+                      "documents":  [
+                                        "../applications/outdoor-applications.md",
+                                        "../materials/fire-performance.md"
+                                    ],
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  }
+              ],
+    "review_status":  "technical-review-needed",
+    "source_ids":  [
+                       "local-website-knowledge-docx"
+                   ],
+    "confidence":  "medium",
+    "last_verified":  null
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/goldensign/pvc-foam-board-expert/schemas/reference-entry.schema.json",
+  "title": "Reference Entry",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "source_type",
+    "publisher",
+    "path_or_url",
+    "claim_category",
+    "review_status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "source_type": {
+      "type": "string"
+    },
+    "publisher": {
+      "type": "string"
+    },
+    "path_or_url": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string"
+    },
+    "access_date": {
+      "type": "string"
+    },
+    "relevant_topic": {
+      "type": "string"
+    },
+    "claim_category": {
+      "type": "string"
+    },
+    "review_status": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

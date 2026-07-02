@@ -1,0 +1,62 @@
+﻿{
+    "schema":  "properties-v2",
+    "status":  "property-definitions-not-guaranteed-values",
+    "items":  [
+                  {
+                      "property":  "density",
+                      "unit":  "g/cm3",
+                      "relevance":  "weight, stiffness, machining, screw holding",
+                      "document":  "../materials/density-and-grade-selection.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "property":  "thickness",
+                      "unit":  "mm",
+                      "relevance":  "rigidity, fit, machining depth, cost",
+                      "document":  "../materials/thickness-guide.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "property":  "surface hardness",
+                      "unit":  "Shore or specified method",
+                      "relevance":  "scratch, dent, handling, edge quality",
+                      "document":  "../materials/mechanical-properties.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "property":  "water resistance",
+                      "unit":  "method dependent",
+                      "relevance":  "cabinets, decoration, outdoor signs",
+                      "document":  "../materials/water-resistance.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "property":  "fire performance",
+                      "unit":  "test classification",
+                      "relevance":  "public interiors, construction, safety",
+                      "document":  "../materials/fire-performance.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  }
+              ],
+    "review_status":  "technical-review-needed",
+    "source_ids":  [
+                       "local-website-knowledge-docx"
+                   ],
+    "confidence":  "medium",
+    "last_verified":  null
+}

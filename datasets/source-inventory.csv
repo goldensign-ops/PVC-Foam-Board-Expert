@@ -1,0 +1,7 @@
+source_id,source_title,source_type,path_or_url,primary_use,review_status,notes
+web-goldensign-home,Goldensign PVC foam sheet website,public_website,https://www.pvcfoamsheet.com/,taxonomy_and_context,source_logged,Marketing wording requires neutral rewriting.
+local-website-knowledge-docx,Goldensign pvcfoamsheet website knowledge base,internal_document,Goldensign_pvcfoamsheet_官网知识库.docx,content_planning_and_candidate_values,source_logged,Technical values require verification.
+local-product-qa-xlsx,Goldensign product information knowledge base,internal_workbook,Goldensign产品信息知识库.xlsx,faq_topic_discovery,source_logged,Sales answers should not be reused directly.
+local-search-performance-xlsx,pvcfoamsheet.com search performance export,search_analytics_workbook,https___www.pvcfoamsheet.com_-Performance-on-Search-2026-06-25.xlsx,seo_topic_prioritization,source_logged,Not a technical source.
+local-images-folder,Image asset folder,image_folder,images/,visual_asset_candidates,source_logged,Requires image metadata and permission review.
+local-product-image-folder,Product Image asset folder,image_folder,Product Image/,visual_asset_candidates,source_logged,Review and move selected assets into images subfolders.

@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/goldensign/pvc-foam-board-expert/schemas/document-metadata.schema.json",
+  "title": "Document Metadata",
+  "type": "object",
+  "required": [
+    "title",
+    "description",
+    "canonical_topic",
+    "audience",
+    "status",
+    "last_reviewed",
+    "maintainer",
+    "source_type"
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 180
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "canonical_topic": {
+      "type": "string"
+    },
+    "audience": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "technical-review-needed",
+        "reviewed",
+        "deprecated"
+      ]
+    },
+    "last_reviewed": {
+      "type": "string",
+      "description": "ISO 8601 date or null if not reviewed."
+    },
+    "maintainer": {
+      "type": "string"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "standard-backed",
+        "datasheet-backed",
+        "test-report-backed",
+        "manufacturer-stated",
+        "experience-based",
+        "requires-verification"
+      ]
+    },
+    "source_paths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

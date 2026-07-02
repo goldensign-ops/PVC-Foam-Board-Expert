@@ -1,0 +1,100 @@
+﻿{
+    "schema":  "applications-v2",
+    "items":  [
+                  {
+                      "id":  "advertising-signage",
+                      "name":  "Advertising and signage",
+                      "recommended_focus":  [
+                                                "surface quality",
+                                                "print adhesion",
+                                                "flatness",
+                                                "outdoor review"
+                                            ],
+                      "document":  "../applications/advertising.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "furniture",
+                      "name":  "Furniture",
+                      "recommended_focus":  [
+                                                "density",
+                                                "thickness",
+                                                "screw holding",
+                                                "edge finish"
+                                            ],
+                      "document":  "../applications/furniture.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "kitchen-cabinets",
+                      "name":  "Kitchen cabinets",
+                      "recommended_focus":  [
+                                                "hardware retention",
+                                                "heat exposure",
+                                                "cleaning",
+                                                "moisture"
+                                            ],
+                      "document":  "../applications/kitchen-cabinets.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "bathroom-cabinets",
+                      "name":  "Bathroom cabinets",
+                      "recommended_focus":  [
+                                                "moisture resistance",
+                                                "hardware",
+                                                "cleaning",
+                                                "edge treatment"
+                                            ],
+                      "document":  "../applications/bathroom-cabinets.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "construction-decoration",
+                      "name":  "Construction decoration",
+                      "recommended_focus":  [
+                                                "fire documentation",
+                                                "installation",
+                                                "dimensional stability"
+                                            ],
+                      "document":  "../applications/construction.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "industrial",
+                      "name":  "Industrial applications",
+                      "recommended_focus":  [
+                                                "chemical exposure",
+                                                "temperature",
+                                                "load",
+                                                "safety"
+                                            ],
+                      "document":  "../applications/industrial-applications.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  }
+              ],
+    "review_status":  "technical-review-needed",
+    "source_ids":  [
+                       "local-website-knowledge-docx"
+                   ],
+    "confidence":  "medium",
+    "last_verified":  null
+}

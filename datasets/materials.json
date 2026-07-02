@@ -1,0 +1,106 @@
+﻿{
+    "schema":  "materials-v2",
+    "items":  [
+                  {
+                      "id":  "pvc-foam-board",
+                      "material":  "PVC foam board",
+                      "family":  "foamed thermoplastic sheet",
+                      "key_attributes":  [
+                                             "lightweight",
+                                             "moisture resistant",
+                                             "machinable",
+                                             "printable"
+                                         ],
+                      "limitations":  [
+                                          "not structural without testing",
+                                          "fire claims require reports",
+                                          "outdoor use needs grade review"
+                                      ],
+                      "document":  "../materials/pvc-foam-board-overview.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "mdf",
+                      "material":  "MDF",
+                      "family":  "wood fiber panel",
+                      "key_attributes":  [
+                                             "smooth",
+                                             "paintable",
+                                             "economical"
+                                         ],
+                      "limitations":  [
+                                          "moisture sensitive unless specified"
+                                      ],
+                      "document":  "../comparisons/pvc-foam-board-vs-mdf.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "plywood",
+                      "material":  "Plywood",
+                      "family":  "wood veneer panel",
+                      "key_attributes":  [
+                                             "stiff",
+                                             "strong",
+                                             "fastener friendly"
+                                         ],
+                      "limitations":  [
+                                          "moisture behavior depends on grade and sealing"
+                                      ],
+                      "document":  "../comparisons/pvc-foam-board-vs-plywood.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "acrylic",
+                      "material":  "Acrylic sheet",
+                      "family":  "solid thermoplastic",
+                      "key_attributes":  [
+                                             "transparent",
+                                             "glossy",
+                                             "display quality"
+                                         ],
+                      "limitations":  [
+                                          "can crack under stress",
+                                          "heavier than foam board"
+                                      ],
+                      "document":  "../comparisons/pvc-foam-board-vs-acrylic.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "acp",
+                      "material":  "Aluminum composite panel",
+                      "family":  "composite panel",
+                      "key_attributes":  [
+                                             "flat",
+                                             "stiff",
+                                             "metal surface"
+                                         ],
+                      "limitations":  [
+                                          "fire behavior depends on core",
+                                          "requires suitable fabrication"
+                                      ],
+                      "document":  "../comparisons/pvc-foam-board-vs-acp.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  }
+              ],
+    "review_status":  "technical-review-needed",
+    "source_ids":  [
+                       "local-website-knowledge-docx"
+                   ],
+    "confidence":  "medium",
+    "last_verified":  null
+}

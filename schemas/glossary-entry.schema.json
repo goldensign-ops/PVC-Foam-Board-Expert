@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/goldensign/pvc-foam-board-expert/schemas/glossary-entry.schema.json",
+  "title": "Glossary Entry",
+  "type": "object",
+  "required": [
+    "term",
+    "definition",
+    "preferred",
+    "status"
+  ],
+  "properties": {
+    "term": {
+      "type": "string"
+    },
+    "preferred": {
+      "type": "boolean"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "definition": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "related_terms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "canonical_document": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "reviewed",
+        "deprecated"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

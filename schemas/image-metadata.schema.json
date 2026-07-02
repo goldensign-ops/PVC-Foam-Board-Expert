@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/goldensign/pvc-foam-board-expert/schemas/image-metadata.schema.json",
+  "title": "Image Metadata",
+  "type": "object",
+  "required": [
+    "image_id",
+    "file_path",
+    "title",
+    "source",
+    "usage_rights",
+    "review_status"
+  ],
+  "properties": {
+    "image_id": {
+      "type": "string"
+    },
+    "file_path": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "date_created": {
+      "type": "string"
+    },
+    "usage_rights": {
+      "type": "string"
+    },
+    "related_documents": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "unreviewed",
+        "approved",
+        "restricted",
+        "deprecated"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

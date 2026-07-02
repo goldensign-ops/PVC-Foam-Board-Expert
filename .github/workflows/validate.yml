@@ -1,0 +1,52 @@
+name: Validate Repository
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  validate:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate JSON datasets and schemas
+        shell: pwsh
+        run: |
+          Get-ChildItem -Recurse -File -Include *.json | ForEach-Object {
+            try {
+              Get-Content -Raw -LiteralPath $_.FullName | ConvertFrom-Json | Out-Null
+              Write-Host "OK $($_.FullName)"
+            } catch {
+              Write-Error "Invalid JSON: $($_.FullName) $($_.Exception.Message)"
+            }
+          }
+
+      - name: Check local Markdown links
+        shell: pwsh
+        run: |
+          $bad = @()
+          Get-ChildItem -Recurse -File -Include *.md | ForEach-Object {
+            $file = $_.FullName
+            $dir = $_.DirectoryName
+            $lines = Get-Content -LiteralPath $file
+            for ($i = 0; $i -lt $lines.Count; $i++) {
+              [regex]::Matches($lines[$i], '\[[^\]]+\]\(([^)]+)\)') | ForEach-Object {
+                $link = $_.Groups[1].Value
+                if ($link -notmatch '^(https?:|mailto:|#)' -and $link -notmatch '^/') {
+                  $target = $link.Split('#')[0]
+                  if ($target -ne '' -and -not (Test-Path -LiteralPath (Join-Path $dir $target))) {
+                    $bad += "${file}:$($i + 1) -> $link"
+                  }
+                }
+              }
+            }
+          }
+          if ($bad.Count -gt 0) {
+            $bad | ForEach-Object { Write-Error $_ }
+            exit 1
+          }
+          Write-Host "Markdown links OK"

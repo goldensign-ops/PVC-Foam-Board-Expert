@@ -1,0 +1,42 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+.cache/
+
+# Generated validation output
+reports/
+validation-output/
+
+# Local archives and working exports
+*.zip
+*.rar
+*.7z
+
+# Office temporary files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Internal source documents and search exports
+*.docx
+*.xlsx
+*.pptx
+
+# Unreviewed raw image source folders/assets
+Product Image/
+images/**/*.jpg
+images/**/*.jpeg
+images/**/*.png
+images/**/*.webp

@@ -1,0 +1,76 @@
+﻿{
+    "schema":  "products-v2",
+    "items":  [
+                  {
+                      "id":  "free-foam-pvc-board",
+                      "name":  "Free Foam PVC Board",
+                      "aliases":  [
+                                      "PVC free foam sheet",
+                                      "expanded PVC sheet"
+                                  ],
+                      "description":  "General-purpose foamed PVC sheet for printing, signage, display, and fabrication.",
+                      "related_documents":  [
+                                                "../manufacturing/free-foam-process.md",
+                                                "../materials/pvc-foam-board-overview.md"
+                                            ],
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "celuka-pvc-board",
+                      "name":  "Celuka PVC Board",
+                      "aliases":  [
+                                      "PVC Celuka sheet",
+                                      "Celuka foam board"
+                                  ],
+                      "description":  "PVC foam board with a denser outer skin and foamed core, commonly used for cabinets, furniture, and construction decoration.",
+                      "related_documents":  [
+                                                "../manufacturing/celuka-process.md",
+                                                "../applications/furniture.md"
+                                            ],
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "co-extruded-pvc-foam-board",
+                      "name":  "Co-extruded PVC Foam Board",
+                      "aliases":  [
+                                      "PVC co-extruded board"
+                                  ],
+                      "description":  "Layered PVC foam board designed for improved surface consistency and selected finishing applications.",
+                      "related_documents":  [
+                                                "../manufacturing/co-extrusion-process.md"
+                                            ],
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "laminated-pvc-foam-board",
+                      "name":  "Laminated PVC Foam Board",
+                      "aliases":  [
+                                      "decorative PVC foam board"
+                                  ],
+                      "description":  "PVC foam core with decorative film or laminate for furniture and interior decoration.",
+                      "related_documents":  [
+                                                "../applications/decoration.md",
+                                                "../manufacturing/bonding.md"
+                                            ],
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  }
+              ],
+    "review_status":  "technical-review-needed",
+    "source_ids":  [
+                       "local-website-knowledge-docx"
+                   ],
+    "confidence":  "medium",
+    "last_verified":  null
+}

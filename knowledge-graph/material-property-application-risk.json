@@ -1,0 +1,30 @@
+{
+  "schema": "material-property-application-risk-v1",
+  "review_status": "technical-review-needed",
+  "nodes": [
+    {"id": "material:pvc-foam-board", "type": "material", "label": "PVC foam board"},
+    {"id": "property:density", "type": "property", "label": "Density"},
+    {"id": "property:thickness", "type": "property", "label": "Thickness"},
+    {"id": "property:water-resistance", "type": "property", "label": "Water resistance"},
+    {"id": "property:fire-performance", "type": "property", "label": "Fire performance"},
+    {"id": "application:signage", "type": "application", "label": "Advertising and signage"},
+    {"id": "application:cabinets", "type": "application", "label": "Kitchen and bathroom cabinets"},
+    {"id": "application:construction-decoration", "type": "application", "label": "Construction decoration"},
+    {"id": "risk:fire-claim", "type": "risk", "label": "Unsupported fire claim"},
+    {"id": "risk:structural-overuse", "type": "risk", "label": "Structural overuse"},
+    {"id": "standard:ul-94", "type": "standard_family", "label": "UL 94 family"},
+    {"id": "standard:astm-d792", "type": "standard_family", "label": "ASTM D792 family"}
+  ],
+  "edges": [
+    {"from": "material:pvc-foam-board", "to": "property:density", "relationship": "has_property", "document": "../materials/density-and-grade-selection.md"},
+    {"from": "material:pvc-foam-board", "to": "property:thickness", "relationship": "has_property", "document": "../materials/thickness-guide.md"},
+    {"from": "material:pvc-foam-board", "to": "property:water-resistance", "relationship": "has_property", "document": "../materials/water-resistance.md"},
+    {"from": "material:pvc-foam-board", "to": "property:fire-performance", "relationship": "has_property", "document": "../materials/fire-performance.md"},
+    {"from": "material:pvc-foam-board", "to": "application:signage", "relationship": "used_in", "document": "../applications/advertising.md"},
+    {"from": "material:pvc-foam-board", "to": "application:cabinets", "relationship": "used_in", "document": "../applications/kitchen-cabinets.md"},
+    {"from": "application:construction-decoration", "to": "risk:fire-claim", "relationship": "has_risk", "document": "../standards/fire-performance-standards.md"},
+    {"from": "application:cabinets", "to": "risk:structural-overuse", "relationship": "has_risk", "document": "../materials/mechanical-properties.md"},
+    {"from": "property:fire-performance", "to": "standard:ul-94", "relationship": "tested_by", "document": "../standards/fire-performance-standards.md"},
+    {"from": "property:density", "to": "standard:astm-d792", "relationship": "tested_by", "document": "../standards/test-methods-map.md"}
+  ]
+}

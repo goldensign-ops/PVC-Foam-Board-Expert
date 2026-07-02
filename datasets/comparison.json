@@ -1,0 +1,124 @@
+﻿{
+    "schema":  "comparison-v2",
+    "items":  [
+                  {
+                      "id":  "pvc-vs-mdf",
+                      "alternative":  "MDF",
+                      "pvc_strengths":  [
+                                            "moisture resistance",
+                                            "low weight",
+                                            "printability"
+                                        ],
+                      "alternative_strengths":  [
+                                                    "smooth paint surface",
+                                                    "rigidity",
+                                                    "cost"
+                                                ],
+                      "document":  "../comparisons/pvc-foam-board-vs-mdf.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "pvc-vs-plywood",
+                      "alternative":  "Plywood",
+                      "pvc_strengths":  [
+                                            "moisture resistance",
+                                            "low weight",
+                                            "consistent surface"
+                                        ],
+                      "alternative_strengths":  [
+                                                    "strength",
+                                                    "stiffness",
+                                                    "fastener holding"
+                                                ],
+                      "document":  "../comparisons/pvc-foam-board-vs-plywood.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "pvc-vs-acrylic",
+                      "alternative":  "Acrylic",
+                      "pvc_strengths":  [
+                                            "opaque signs",
+                                            "low weight",
+                                            "easy routing"
+                                        ],
+                      "alternative_strengths":  [
+                                                    "transparency",
+                                                    "gloss",
+                                                    "display appearance"
+                                                ],
+                      "document":  "../comparisons/pvc-foam-board-vs-acrylic.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "pvc-vs-acp",
+                      "alternative":  "ACP",
+                      "pvc_strengths":  [
+                                            "routing",
+                                            "printing",
+                                            "simple fabrication"
+                                        ],
+                      "alternative_strengths":  [
+                                                    "flatness",
+                                                    "stiffness",
+                                                    "exterior panels"
+                                                ],
+                      "document":  "../comparisons/pvc-foam-board-vs-acp.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "pvc-vs-wpc",
+                      "alternative":  "WPC",
+                      "pvc_strengths":  [
+                                            "smooth surface",
+                                            "printing",
+                                            "light weight"
+                                        ],
+                      "alternative_strengths":  [
+                                                    "wood-like behavior",
+                                                    "composite decorative use"
+                                                ],
+                      "document":  "../comparisons/pvc-foam-board-vs-wpc.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  },
+                  {
+                      "id":  "pvc-vs-aluminum",
+                      "alternative":  "Aluminum",
+                      "pvc_strengths":  [
+                                            "low weight",
+                                            "easy cutting",
+                                            "non-metallic"
+                                        ],
+                      "alternative_strengths":  [
+                                                    "strength",
+                                                    "heat tolerance",
+                                                    "metal durability"
+                                                ],
+                      "document":  "../comparisons/pvc-foam-board-vs-aluminum.md",
+                      "review_status":  "technical-review-needed",
+                      "source_ids":  [
+                                         "local-website-knowledge-docx"
+                                     ]
+                  }
+              ],
+    "review_status":  "technical-review-needed",
+    "source_ids":  [
+                       "local-website-knowledge-docx"
+                   ],
+    "confidence":  "medium",
+    "last_verified":  null
+}
